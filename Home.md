@@ -14,7 +14,7 @@ This is a CTF online judge platform developed by Tp0t.
 
 使用prettier规约，由prettierrc文件控制
 
-####V1.0
+#### V1.0
 - 待实现：
 - 创建题目时题目长度限
 - flag格式确定，创建题目不需要输入带{}flag
