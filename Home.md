@@ -39,3 +39,4 @@ This is a CTF online judge platform developed by Tp0t.
 - admin user页面由前端排序更换为后端排序，由不分页更改为分页
 - 多元排序
 - 增加一个tools页面，作为网络在线工具归类页面
+- 同一个账号只能在一个地方登陆，多个登陆前一个被踢出
