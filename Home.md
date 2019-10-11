@@ -27,7 +27,7 @@ This is a CTF online judge platform developed by Tp0t.
 | revenge  | 涉及某些CVE，或者整站CMS靶场形式，或者需要多个方向结合       | 500-1000 |
 |          |                                                              |          |
 
-#### V1.0
+#### V1.0-bug-list
 - 一二三血火焰标识更换为字母头像
 - Rank页面滚动
 - admin User页面用户名过长滚动条适配问题
@@ -38,6 +38,7 @@ This is a CTF online judge platform developed by Tp0t.
 - 密码修改与重置
 - 用户注册成功需要反馈
 - subscription报错删除
+- 一二三血加分10%、8%、5%（注意改数据库来补加）
 
 
 #### V2.0 预计功能：
