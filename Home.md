@@ -40,6 +40,7 @@ This is a CTF online judge platform developed by Tp0t.
 - [x] subscription报错删除
 - [ ] 一二三血加分10%、8%、5%（注意改数据库来补加）
 - [x] 奇怪的forbidden
+- [ ] 后端代码清理
 
 #### V2.0 预计功能：
 
@@ -54,3 +55,5 @@ This is a CTF online judge platform developed by Tp0t.
 - admin user页面由前端排序更换为后端排序，由不分页更改为分页
 - 多元排序
 - 增加一个tools页面，作为网络在线工具归类页面
+- 支持PWA
+- 使用Notification API增强公告提示
