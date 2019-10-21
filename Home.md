@@ -39,7 +39,7 @@ This is a CTF online judge platform developed by Tp0t.
 - [ ] 用户注册成功需要反馈
 - [x] subscription报错删除
 - [ ] 一二三血加分10%、8%、5%（注意改数据库来补加）
-
+- [x] 奇怪的forbidden
 
 #### V2.0 预计功能：
 
