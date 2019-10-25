@@ -28,7 +28,7 @@ This is a CTF online judge platform developed by Tp0t.
 |          |                                                              |          |
 
 #### V1.0-todo-list
-- [ ] 一二三血火焰标识更换为字母头像
+- [x] 一二三血火焰标识更换为字母头像
 - [x] Rank页面滚动
 - [ ] admin User页面用户名过长滚动条适配问题
 - [ ] 添加学号格式rules
@@ -40,7 +40,7 @@ This is a CTF online judge platform developed by Tp0t.
 - [x] subscription报错删除
 - [ ] 一二三血加分10%、8%、5%（注意改数据库来补加）
 - [x] 奇怪的forbidden
-- [ ] 后端代码清理
+- [x] 后端代码清理
 
 #### V2.0 预计功能：
 
