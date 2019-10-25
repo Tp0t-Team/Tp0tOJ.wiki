@@ -58,3 +58,4 @@ This is a CTF online judge platform developed by Tp0t.
 - 支持PWA
 - 使用Notification API增强公告提示
 - 支持题目的删除，以及replica的关闭
+- 使用Redis缓存排名与积分
