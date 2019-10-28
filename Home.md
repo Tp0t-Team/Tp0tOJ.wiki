@@ -42,6 +42,7 @@ This is a CTF online judge platform developed by Tp0t.
 - [x] 奇怪的forbidden
 - [x] 后端代码清理
 - [x] 用户头像功能（个人页面）rank123名、123血
+- [ ] rank下半部分未登录情况下取消跳转
 
 #### V2.0 预计功能：
 
